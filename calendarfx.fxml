@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.calendarfx.view.CalendarView?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="mx.edu.utez.integradora.Proyecto.ColoresFX"
+            prefWidth="900" prefHeight="600">
+
+    <!-- Barra para agregar evento -->
+    <HBox spacing="10" AnchorPane.topAnchor="60" AnchorPane.leftAnchor="220" AnchorPane.rightAnchor="20"
+          prefHeight="40" alignment="CENTER_LEFT">
+        <TextField fx:id="eventTitleField" promptText="Título del evento" HBox.hgrow="ALWAYS"/>
+        <Button text="Agregar evento" onAction="#onAddEvent"/>
+    </HBox>
+
+    <!-- Panel lateral izquierdo: Pendientes -->
+    <Pane prefWidth="200" AnchorPane.topAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.bottomAnchor="0">
+        <children>
+            <ImageView fitHeight="120.0" fitWidth="160.0" layoutX="20.0" layoutY="10.0"
+                       pickOnBounds="true" preserveRatio="true">
+                <image>
+                    <Image url="@Imagenes/TimeCrafts.png"/>
+                </image>
+            </ImageView>
+
+            <Label layoutX="27.0" layoutY="140.0" text="Pendientes">
+                <font>
+                    <Font name="Arial Black" size="24.0"/>
+                </font>
+            </Label>
+
+            <CheckBox layoutX="27.0" layoutY="200.0"/>
+            <TextField layoutX="51.0" layoutY="196.0"/>
+
+            <CheckBox layoutX="27.0" layoutY="242.0"/>
+            <TextField layoutX="51.0" layoutY="238.0"/>
+
+            <CheckBox layoutX="27.0" layoutY="284.0"/>
+            <TextField layoutX="51.0" layoutY="280.0"/>
+
+            <CheckBox layoutX="27.0" layoutY="328.0"/>
+            <TextField layoutX="51.0" layoutY="324.0"/>
+
+            <CheckBox layoutX="27.0" layoutY="376.0"/>
+            <TextField layoutX="51.0" layoutY="372.0"/>
+
+            <CheckBox layoutX="27.0" layoutY="421.0"/>
+            <TextField layoutX="51.0" layoutY="417.0"/>
+
+            <CheckBox layoutX="27.0" layoutY="471.0"/>
+            <TextField layoutX="51.0" layoutY="467.0"/>
+
+            <CheckBox layoutX="27.0" layoutY="523.0"/>
+            <TextField layoutX="51.0" layoutY="519.0"/>
+
+            <CheckBox layoutX="27.0" layoutY="575.0"/>
+            <TextField layoutX="51.0" layoutY="571.0"/>
+
+            <CheckBox layoutX="27.0" layoutY="624.0"/>
+            <TextField layoutX="51.0" layoutY="620.0"/>
+        </children>
+    </Pane>
+
+    <!-- Vista de calendario -->
+    <CalendarView fx:id="calendarView"
+                  AnchorPane.topAnchor="110"
+                  AnchorPane.leftAnchor="200"
+                  AnchorPane.rightAnchor="0"
+                  AnchorPane.bottomAnchor="0"/>
+</AnchorPane>
